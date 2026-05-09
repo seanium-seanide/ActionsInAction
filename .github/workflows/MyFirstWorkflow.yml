@@ -13,7 +13,7 @@ jobs:
 
     steps:
       - name: Print greeting
-      - run: |
+        run: |
           echo "Hello, world!"
 
       - name: Checkout
